@@ -15,6 +15,8 @@
 | bltz      | $rs, offset | All | Yes ✅ | Yes ✅ |
 | bne       | $rs, $rt, offset | All | Yes ✅ | Yes ✅ |
 | break     | none | All | Yes ✅ | Yes ✅ |
+| clo     | none | 1 to 5 | Yes ✅ | Yes ✅ |
+| clz     | none | 1 to 5 | Yes ✅ | Yes ✅ |
 | deret     | none | All | Yes ✅ | Yes ✅ |
 | di        | none | All | Yes ✅ | Yes ✅ |
 | di        | $rt | All | Yes ✅ | Yes ✅ |
