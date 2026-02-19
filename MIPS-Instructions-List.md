@@ -10,13 +10,14 @@
 | andi      | $rd, $rs, $rt | All | Yes ✅ | Yes ✅ |
 | beq       | $rs, $rt, offset | All | Yes ✅ | Yes ✅ |
 | bgez      | $rs, offset | All | Yes ✅ | Yes ✅ |
-| bgezall     | $rs, offset | 2 to 5 | Yes ✅ | Yes ✅ |
-| bgezl     | $rs, offset | All | Yes ✅ | Yes ✅ |
+| bgezall     | $rs, offset | 1 to 5 | Yes ✅ | Yes ✅ |
+| bgezl     | $rs, offset | 1 to 5 | Yes ✅ | Yes ✅ |
 | bgtz      | $rs, offset | All | Yes ✅ | Yes ✅ |
 | bitswap   | $rd, $rt    | 6   | No ❌ | No ❌ | 
 | blez      | $rs, offset | All | Yes ✅ | Yes ✅ |
 | bltz      | $rs, offset | All | Yes ✅ | Yes ✅ |
-| bltzl     | $rs, offset | All | Yes ✅ | Yes ✅ |
+| bltzall   | $rs, offset | 1 to 5 | Yes ✅ | Yes ✅ |
+| bltzl     | $rs, offset | 1 to 5 | Yes ✅ | Yes ✅ |
 | bne       | $rs, $rt, offset | All | Yes ✅ | Yes ✅ |
 | break     | none | All | Yes ✅ | Yes ✅ |
 | clo     | none | 1 to 5 | Yes ✅ | Yes ✅ |
