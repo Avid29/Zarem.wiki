@@ -96,4 +96,4 @@
 | xori      | $rd, $rs, $rt | All | Yes ✅ | Yes ✅ |
 
 
-###### **If this list is missing any MIPS instructions, please submit an issue with the name of the instruction(s)*
+**If this list is missing any MIPS instructions, please submit an issue with the name of the instruction(s)*
