@@ -84,15 +84,15 @@
 | sync      | none | All | Yes ✅ | No ❌ |
 | syscall   | none | All | Yes ✅ | Yes ✅ |
 | teq       | $rs, $rt | All | Yes ✅ | Yes ✅ |
-| tge       | $rs, $rt | All | Yes ✅ | Yes ✅ |
-| tgeu      | $rs, $rt | All | Yes ✅ | Yes ✅ |
+| tge       | $rs, $rt | 2 to 6 | Yes ✅ | Yes ✅ |
+| tgeu      | $rs, $rt | 2 to 6 | Yes ✅ | Yes ✅ |
 | tlbp      | none | All | Yes ✅ | Yes ✅ |
 | tlbr      | none | All | Yes ✅ | Yes ✅ |
 | tlbwi     | none | All | Yes ✅ | Yes ✅ |
 | tlbwr     | none | All | Yes ✅ | Yes ✅ |
-| tlt       | $rs, $rt | All | Yes ✅ | Yes ✅ |
-| tltu      | $rs, $rt | All | Yes ✅ | Yes ✅ |
-| tne       | $rs, $rt | All | Yes ✅ | Yes ✅ |
+| tlt       | $rs, $rt | 2 to 6 | Yes ✅ | Yes ✅ |
+| tltu      | $rs, $rt | 2 to 6 | Yes ✅ | Yes ✅ |
+| tne       | $rs, $rt | 2 to 6 | Yes ✅ | Yes ✅ |
 | wait      | none | All | Yes ✅ | Yes ✅ |
 | xor       | $rd, $rs, $rt | All | Yes ✅ | Yes ✅ |
 | xori      | $rd, $rs, $rt | All | Yes ✅ | Yes ✅ |
