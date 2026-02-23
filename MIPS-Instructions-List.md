@@ -48,9 +48,13 @@
 | jr          | $rs | All | Yes ✅ | Yes ✅ |
 | lb          | $rt, offset($rs) | All | Yes ✅ | Yes ✅ |
 | lbh         | $rt, offset($rs) | All | Yes ✅ | Yes ✅ |
+| ldc1        | $ft, offset($rs) | All | Yes ✅ | Yes ✅ |
+| ldxc1       | $fd, $rt($rs) | All | Yes ✅ | Yes ✅ |
 | lh          | $rt, offset($rs) | All | Yes ✅ | Yes ✅ |
 | lhu         | $rt, offset($rs) | All | Yes ✅ | Yes ✅ |
 | lw          | $rt, offset($rs) | All | Yes ✅ | Yes ✅ |
+| lwc1        | $ft, offset($rs) | All | Yes ✅ | Yes ✅ |
+| lwxc1       | $fd, $rt($rs) | All | Yes ✅ | Yes ✅ |
 | lui         | $rt, immediate | All | Yes ✅ | Yes ✅ |
 | madd        | $rs, $rt | 1 to 5 | Yes ✅ | Yes ✅ |
 | maddu       | $rs, $rt | 1 to 5 | Yes ✅ | Yes ✅ |
@@ -89,6 +93,9 @@
 | round.W.fmt | $fd, $fs, $ft | All | Yes ✅ | No ❌ |
 | rsqrt.fmt   | $fd, $fs, $ft | All | Yes ✅ |No ❌ |
 | sb          | $rt, offset($rs) | All | Yes ✅ | Yes ✅ |
+| sdbbp       | code | All | Yes ✅ | No ❌ |
+| sdc1        | $ft, offset($rs) | All | Yes ✅ | Yes ✅ |
+| sdxc1       | $fd, $rt($rs) | All | Yes ✅ | Yes ✅ |
 | sh          | $rt, offset($rs) | All | Yes ✅ | Yes ✅ |
 | sll         | $rd, $rt, sa | All | Yes ✅ | Yes ✅ |
 | sllv        | $rd, $rt, $rs | All | Yes ✅ | Yes ✅ |
@@ -103,6 +110,8 @@
 | subu        | $rd, $rs, $rt | All | Yes ✅ | Yes ✅ |
 | sub.fmt     | $fd, $fs, $ft | All | Yes ✅ | No ❌ |
 | sw          | $rt, offset($rs) | All | Yes ✅ | Yes ✅ |
+| swc1        | $ft, offset($rs) | All | Yes ✅ | Yes ✅ |
+| swxc1       | $fd, $rt($rs) | All | Yes ✅ | Yes ✅ |
 | sync        | none | All | Yes ✅ | No ❌ |
 | syscall     | none | All | Yes ✅ | Yes ✅ |
 | teq         | $rs, $rt | All | Yes ✅ | Yes ✅ |
@@ -124,6 +133,7 @@
 | trunc.L.fmt | $fd, $fs | All | Yes ✅ | No ❌ |
 | trunc.W.fmt | $fd, $fs | All | Yes ✅ | No ❌ |
 | wait        | none | All | Yes ✅ | Yes ✅ |
+| wrpgpr      | $rd, $rt | All | Yes ✅ | No ❌ |
 | wsbh        | $rd, $rt | All | Yes ✅ | No ❌ |
 | xor         | $rd, $rs, $rt | All | Yes ✅ | Yes ✅ |
 | xori        | $rd, $rs, $rt | All | Yes ✅ | Yes ✅ |
