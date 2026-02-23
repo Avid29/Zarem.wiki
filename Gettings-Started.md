@@ -82,6 +82,6 @@ hello_world_str:
 
 ### Running the code
 
-Once your code is written, navigate to `Debug > Start Without Debugging` on the menu bar.
+Once your code is written, select `Debug > Start Without Debugging` on the menu bar to begin execution.
 
 A console window will open to show program output.
