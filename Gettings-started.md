@@ -1,41 +1,38 @@
-## Creating a project
+# Getting Started with Zarem
 
-Step one is to create a project. This can be done either by going to "File > New > New Project" on the title bar, clicking "Create New Project" on the explorer view when no project/folder is open, or with the keyboard short cut `Ctrl + Shift + N`.
+Welcome to **Zarem**, a specialized IDE for MIPS assembly development and emulation. This guide will walk you through setting up your first project and executing a "Hello World" program.
 
-There are currently very few project options. Just give your project a name, select a folder for it to be created in (a new folder with the projects name will be created in that folder), select a MIPS version, and a module format.
+### Creating Your First Project
 
-### MIPS Version
+To begin coding, you must first initialize a project environment. You can do this in three ways:
 
-The MIPS version will slightly vary which instructions are available to you. For a list of instructions and which version they exist in, you can refer to the [MIPS instruction list](https://github.com/Avid29/Zarem/wiki/MIPS-Instructions-List).
+1. **Menu Bar:** Navigate to File > New > New Project.
+2. **Explorer View:** Click Create New Project (visible when no folder is open).
+3. **Shortcut:** Press Ctrl + Shift + N.
 
-### Module Format
+### Configuration Options
 
-Currently the only format option is ELF (Executable and Linkable Format).
+When creating a project, you will need to specify the following:
+1. **Project Name:** The title of your work (a sub-folder will be created automatically).
+2. **Location:** The directory where your project files will reside.
+3. **MIPS Version:** Determines the available instruction set. See the [MIPS Instruction List](https://github.com/Avid29/Zarem/wiki/MIPS-Instructions-List) for compatibility details.
+4. **Module Format:** Currently, Zarem exclusively supports ELF (Executable and Linkable Format).
 
-## Zarem / MIPS Hello World
+## Tutorial: MIPS Hello World
 
-There's 3 components typically needed for a hello world program:
+Unlike high-level languages, MIPS requires manual management of memory and system calls. Because Zarem does not automatically link a startup module, you are responsible for defining both the entry point **and the exit logic**.
 
-1. The entry-point
-2. "Hello World" String
-3. The print string syscall
+### 1. Defining the Entry Point
 
-Zarem adds one component because it does not link in a startup module
-
-4. Exit process
-
-### The entry-point
-
-Zarem looks for the label `entry` as the entry point when it boots the MIPS emulator. The default assembler section is `.text`, but it doesn't hurt to clarify.
+Zarem boots the emulator by looking for a specific label: `entry`. While the assembler defaults to the .text section, it is best practice to define it explicitly.
 
 ```asm
 .text
     entry:
 ```
 
-### The "Hello World" string
-
-The "Hello World" string needs to be declared somewhere in the module in order to be printed during runtime. Zarem uses the typical `.ascii` and `.asciiz` directives for declaring a char array and a null-terminated string respectively.
+### 2. Storing the String
+Data like text strings must be stored in the `.data` section of memory. We use the `.asciiz` directive, which automatically adds a null terminator (`\0`) to the end of the string. This is essential for the print syscall to know where to stop.
 
 ```asm
 .data
@@ -43,43 +40,48 @@ hello_world_str:
     .asciiz "Hello World"
 ```
 
-### The print call
+### 3. The Print Syscall
+To output text, we interface with Zarem's trap handler using a syscall. To print:
 
-Currently, Zarem has only one "trap handler" for processing syscalls. For more information on the available syscalls, see the [Syscall Table](https://github.com/Avid29/Zarem/wiki/Syscall-Table), but what we need to know right now is that to print our string we will use syscall code `4`, and we will store the address of the string we'd like to print in `$a0`.
+* Load the Service Code (`4`) into register `$v0`.
+* Load the Memory Address of your string into register `$a0`.
 
 ```asm
-la   $a0, hello_world_str
-xori $v0, $zero, 4
+la   $a0, hello_world_str  # Load address of the string
+xori $v0, $zero, 4         # Service code 4: Print String
 syscall
 ```
 
-### Exiting gracefully
-
-Syscall code `10` ends the emulation. We must call it at the end of processes, or they may enter memory that is not intended to execute resulting in unexpected behavior
+4. Exiting Gracefully
+If you don't explicitly stop the CPU, it will continue executing whatever bits are left in memory, leading to crashes or "undefined behavior." Use syscall `10` to terminate the process.
 
 ```asm
-xori $v0, $zero, 10
+xori $v0, $zero, 10        # Service code 10: Exit
 syscall
 ```
+## Final Code Implementation
 
-### Putting it all together
+Combine the segments above into a single file (e.g., `main.asm`). Note that the `.data` section can be placed after, before, or interspersed within the `.text` section, it's just a matter of preference (though interspersed may be inconvenient).
 
 ```asm
-# Declare the entry point as the start of the text section
 .text
 entry:
+    # Print the string to console
+    la   $a0, hello_world_str
+    xori $v0, $zero, 4
+    syscall
 
-# Call the print string syscall with the hello world string as the argument
-la   $a0, hello_world_str
-xori $v0, $zero, 4
-syscall
+    # Exit the program gracefully
+    xori $v0, $zero, 10
+    syscall
 
-# Exit gracefully 
-xori $v0, $zero, 10
-syscall
-
-# Declare the hello world string in the data section
 .data
 hello_world_str:
-    .asciiz "Hello World"
+    .asciiz "Hello World! Welcome to Zarem."
 ```
+
+### Running the code
+
+Once your code is written, navigate to `Debug > Start Without Debugging` on the menu bar.
+
+A console window will open to show program output.
