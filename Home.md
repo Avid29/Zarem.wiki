@@ -1,1 +1,2 @@
-Welcome to the Zarem wiki!
+# Welcome to the Zarem wiki!
+
