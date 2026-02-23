@@ -120,10 +120,10 @@
 | tgei        | $rs, immediate | 2 to 5 | Yes ✅ | Yes ✅ |
 | tgeiu       | $rs, immediate | 2 to 5 | Yes ✅ | Yes ✅ |
 | tgeu        | $rs, $rt | 2 to 6 | Yes ✅ | Yes ✅ |
-| tlbp        | none | All | Yes ✅ | Yes ✅ |
-| tlbr        | none | All | Yes ✅ | Yes ✅ |
-| tlbwi       | none | All | Yes ✅ | Yes ✅ |
-| tlbwr       | none | All | Yes ✅ | Yes ✅ |
+| tlbp        | none | All | Yes ✅ | No ❌ |
+| tlbr        | none | All | Yes ✅ | No ❌ |
+| tlbwi       | none | All | Yes ✅ | No ❌ |
+| tlbwr       | none | All | Yes ✅ | No ❌ |
 | tlt         | $rs, $rt | 2 to 6 | Yes ✅ | Yes ✅ |
 | tlti        | $rs, immediate | 2 to 5 | Yes ✅ | Yes ✅ |
 | tltiu       | $rs, immediate | 2 to 5 | Yes ✅ | Yes ✅ |
