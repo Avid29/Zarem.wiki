@@ -48,7 +48,7 @@ hello_world_str:
 Currently, Zarem has only one "trap handler" for processing syscalls. For more information on the available syscalls, see the [Syscall Table](https://github.com/Avid29/Zarem/wiki/Syscall-Table), but what we need to know right now is that to print our string we will use syscall code `4`, and we will store the address of the string we'd like to print in `$a0`.
 
 ```asm
-la $a0, $zero, hello_world_str
+la   $a0, $zero, hello_world_str
 xori $v0, $zero, 4
 syscall
 ```
@@ -70,7 +70,7 @@ syscall
 entry:
 
 # Call the print string syscall with the hello world string as the argument
-la $a0, $zero, hello_world_str
+la   $a0, $zero, hello_world_str
 xori $v0, $zero, 4
 syscall
 
