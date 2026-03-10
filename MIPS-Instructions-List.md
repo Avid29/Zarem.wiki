@@ -94,8 +94,8 @@
 | rsqrt.fmt   | $fd, $fs, $ft | All | Yes ✅ | No ❌ |
 | sb          | $rt, offset($rs) | All | Yes ✅ | Yes ✅ |
 | sdbbp       | code | All | Yes ✅ | No ❌ |
-| sdc1        | $ft, offset($rs) | All | Yes ✅ | Yes ✅ |
-| sdxc1       | $fd, $rt($rs) | All | Yes ✅ | Yes ✅ |
+| sdc1        | $ft, offset($rs) | All | Yes ✅ | No ❌ |
+| sdxc1       | $fd, $rt($rs) | All | Yes ✅ | No ❌ |
 | sh          | $rt, offset($rs) | All | Yes ✅ | Yes ✅ |
 | sll         | $rd, $rt, sa | All | Yes ✅ | Yes ✅ |
 | sllv        | $rd, $rt, $rs | All | Yes ✅ | Yes ✅ |
