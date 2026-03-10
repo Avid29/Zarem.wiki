@@ -1,3 +1,4 @@
+# Real Instructions
 | Instruction Name | Arg Pattern | MIPS Versions | Assembler Support | Emulator Support |
 | ----------- | ------------- | ----------------- | ---------------- | ---------------- |
 | abs.fmt     | $fd, $fs, $ft | All | Yes ✅ | Yes ✅ |
@@ -142,5 +143,18 @@
 | xor         | $rd, $rs, $rt | All | Yes ✅ | Yes ✅ |
 | xori        | $rd, $rs, $rt | All | Yes ✅ | Yes ✅ |
 
-
 **If this list is missing any MIPS instructions, please submit an issue with the name of the instruction(s)*
+
+# Pseudo-Instructions
+| Instruction Name | Arg Pattern | MIPS Versions | Supported | 
+| ----------- | ------------- | ---------------- | --------- |
+| abs         | $rt, $rs | All | Yes ✅ | Yes ✅ |
+| b           | offset | All | Yes ✅ | Yes ✅ |
+| bal         | offset | All | Yes ✅ | Yes ✅ |
+| blt         | $rs, $rt, offset | All | Yes ✅ | Yes ✅ |
+| la          | address | All | Yes ✅ | Yes ✅ |
+| li          | immediate | All | Yes ✅ | Yes ✅ |
+| move        | $rt, $rs | All | Yes ✅ | Yes ✅ |
+| nop         | none | All | Yes ✅ | Yes ✅ |
+| sge         | $rd, $rs, $rt | All | Yes ✅ | Yes ✅ |
+| ssnop       | none | All | Yes ✅ | Yes ✅ |
