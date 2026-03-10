@@ -49,11 +49,13 @@
 | lb          | $rt, offset($rs) | All | Yes ✅ | Yes ✅ |
 | lbh         | $rt, offset($rs) | All | Yes ✅ | Yes ✅ |
 | ldc1        | $ft, offset($rs) | All | Yes ✅ | No ❌ |
+| ldc2        | $rt, offset($rs) | All | No ❌ | No ❌ |
 | ldxc1       | $fd, $rt($rs) | All | Yes ✅ | No ❌ |
 | lh          | $rt, offset($rs) | All | Yes ✅ | Yes ✅ |
 | lhu         | $rt, offset($rs) | All | Yes ✅ | Yes ✅ |
 | lw          | $rt, offset($rs) | All | Yes ✅ | Yes ✅ |
 | lwc1        | $ft, offset($rs) | All | Yes ✅ | No ❌ |
+| lwc2        | $rt, offset($rs) | All | No ❌ | No ❌ |
 | lwxc1       | $fd, $rt($rs) | All | Yes ✅ | No ❌ |
 | lui         | $rt, immediate | All | Yes ✅ | Yes ✅ |
 | madd        | $rs, $rt | 1 to 5 | Yes ✅ | Yes ✅ |
@@ -95,6 +97,7 @@
 | sb          | $rt, offset($rs) | All | Yes ✅ | Yes ✅ |
 | sdbbp       | code | All | Yes ✅ | No ❌ |
 | sdc1        | $ft, offset($rs) | All | Yes ✅ | No ❌ |
+| sdc2        | $rt, offset($rs) | All | No ❌ | No ❌ |
 | sdxc1       | $fd, $rt($rs) | All | Yes ✅ | No ❌ |
 | sh          | $rt, offset($rs) | All | Yes ✅ | Yes ✅ |
 | sll         | $rd, $rt, sa | All | Yes ✅ | Yes ✅ |
@@ -111,6 +114,7 @@
 | sub.fmt     | $fd, $fs, $ft | All | Yes ✅ | Yes ✅ |
 | sw          | $rt, offset($rs) | All | Yes ✅ | Yes ✅ |
 | swc1        | $ft, offset($rs) | All | Yes ✅ | No ❌ |
+| swc2        | $rt, offset($rs) | All | No ❌ | No ❌ |
 | swxc1       | $fd, $rt($rs) | All | Yes ✅ | No ❌ |
 | sync        | none | All | Yes ✅ | No ❌ |
 | syscall     | none | All | Yes ✅ | Yes ✅ |
