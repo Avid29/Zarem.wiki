@@ -48,13 +48,13 @@
 | jr          | $rs | All | Yes ✅ | Yes ✅ |
 | lb          | $rt, offset($rs) | All | Yes ✅ | Yes ✅ |
 | lbh         | $rt, offset($rs) | All | Yes ✅ | Yes ✅ |
-| ldc1        | $ft, offset($rs) | All | Yes ✅ | Yes ✅ |
-| ldxc1       | $fd, $rt($rs) | All | Yes ✅ | Yes ✅ |
+| ldc1        | $ft, offset($rs) | All | Yes ✅ | No ❌ |
+| ldxc1       | $fd, $rt($rs) | All | Yes ✅ | No ❌ |
 | lh          | $rt, offset($rs) | All | Yes ✅ | Yes ✅ |
 | lhu         | $rt, offset($rs) | All | Yes ✅ | Yes ✅ |
 | lw          | $rt, offset($rs) | All | Yes ✅ | Yes ✅ |
-| lwc1        | $ft, offset($rs) | All | Yes ✅ | Yes ✅ |
-| lwxc1       | $fd, $rt($rs) | All | Yes ✅ | Yes ✅ |
+| lwc1        | $ft, offset($rs) | All | Yes ✅ | No ❌ |
+| lwxc1       | $fd, $rt($rs) | All | Yes ✅ | No ❌ |
 | lui         | $rt, immediate | All | Yes ✅ | Yes ✅ |
 | madd        | $rs, $rt | 1 to 5 | Yes ✅ | Yes ✅ |
 | maddu       | $rs, $rt | 1 to 5 | Yes ✅ | Yes ✅ |
@@ -110,8 +110,8 @@
 | subu        | $rd, $rs, $rt | All | Yes ✅ | Yes ✅ |
 | sub.fmt     | $fd, $fs, $ft | All | Yes ✅ | Yes ✅ |
 | sw          | $rt, offset($rs) | All | Yes ✅ | Yes ✅ |
-| swc1        | $ft, offset($rs) | All | Yes ✅ | Yes ✅ |
-| swxc1       | $fd, $rt($rs) | All | Yes ✅ | Yes ✅ |
+| swc1        | $ft, offset($rs) | All | Yes ✅ | No ❌ |
+| swxc1       | $fd, $rt($rs) | All | Yes ✅ | No ❌ |
 | sync        | none | All | Yes ✅ | No ❌ |
 | syscall     | none | All | Yes ✅ | Yes ✅ |
 | teq         | $rs, $rt | All | Yes ✅ | Yes ✅ |
