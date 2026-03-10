@@ -24,9 +24,10 @@ Unlike high-level languages, MIPS requires manual management of memory and syste
 
 ### 1. Defining the Entry Point
 
-Zarem boots the emulator by looking for a specific label: `entry`. While the assembler defaults to the .text section, it is best practice to define it explicitly.
+Zarem boots the emulator by looking for a specific **global** label: `entry`. While the assembler defaults to the .text section, it is best practice to define it explicitly.
 
 ```asm
+.globl entry
 .text
     entry:
 ```
@@ -52,7 +53,7 @@ xori $v0, $zero, 4         # Service code 4: Print String
 syscall
 ```
 
-4. Exiting Gracefully
+### 4. Exiting Gracefully
 If you don't explicitly stop the CPU, it will continue executing whatever bits are left in memory, leading to crashes or "undefined behavior." Use syscall `10` to terminate the process.
 
 ```asm
@@ -64,6 +65,7 @@ syscall
 Combine the segments above into a single file (e.g., `main.asm`). Note that the `.data` section can be placed after, before, or interspersed within the `.text` section, it's just a matter of preference (though interspersed may be inconvenient).
 
 ```asm
+.globl entry
 .text
 entry:
     # Print the string to console
