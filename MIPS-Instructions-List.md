@@ -6,6 +6,7 @@
 | addi        | $rd, $rs, immediate | All | Yes ✅ | Yes ✅ |
 | addu        | $rd, $rs, $rt | All | Yes ✅ | Yes ✅ |
 | addui       | $rd, $rs, immediate | All | Yes ✅ | Yes ✅ |
+| addupc      | $rs, immediate | All | No ❌ | No ❌ | 
 | add.fmt     | $fd, $fs, $ft | All | Yes ✅ | Yes ✅ |
 | and         | $rd, $rs, $rt | All | Yes ✅ | Yes ✅ |
 | andi        | $rd, $rs, $rt | All | Yes ✅ | Yes ✅ |
