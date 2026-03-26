@@ -73,10 +73,10 @@
 | mthi        | $rs | All | Yes ✅ | Yes ✅ |
 | mtlo        | $rs | All | Yes ✅ | Yes ✅ |
 | movf.fmt    | $fd, $fs, cc | 1 to 5 | No ❌ | No ❌ |
-| movn        | $rd, $rs, $rt | 1 to 5 | No ❌ | No ❌ |
+| movn        | $rd, $rs, $rt | 1 to 5 | Yes ✅ | Yes ✅ |
 | movn.fmt    | $fd, $fs, $rt | 1 to 5 | No ❌ | No ❌ |
 | movt        | $fd, $fs, cc | 1 to 5 | No ❌ | No ❌ |
-| movz        | $rd, $rs, $rt | 1 to 5 | No ❌ | No ❌ |
+| movz        | $rd, $rs, $rt | 1 to 5 | Yes ✅ | Yes ✅ |
 | movz.fmt    | $fd, $fs, $rt | 1 to 5 | No ❌ | No ❌ |
 | msub        | $rs, $rt | 1 to 5 | Yes ✅ | Yes ✅ |
 | msubu       | $rs, $rt | 1 to 5 | Yes ✅ | Yes ✅ |
