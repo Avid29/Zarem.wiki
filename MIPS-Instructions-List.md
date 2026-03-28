@@ -145,7 +145,7 @@
 | xor         | $rd, $rs, $rt       | MIPS I        |                 | Yes ✅            | Yes ✅          |
 | xori        | $rd, $rs, immediate | MIPS I        |                 | Yes ✅            | Yes ✅          |
 
-**`recip.fmt` was added in MIPS IV, then removed for MIPS32 Release 1 (though available in MIPS64 Release 1), then restored to both MIPS32 and MIPS64 in Release 2. In Zarem it is simply available in versions greater than MIPS IV.*
+**`recip.fmt` was added in MIPS IV, then removed for MIPS32 Release 1 (though available in MIPS64 Release 1), then restored to both MIPS32 and MIPS64 in Release 2. In Zarem it is simply available in all versions greater than MIPS IV.*
 
 ***If this list is missing any MIPS instructions, please submit an issue with the name of the instruction(s)*
 
