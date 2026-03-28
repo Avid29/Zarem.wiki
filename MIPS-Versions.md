@@ -5,20 +5,20 @@
 | ----------------- | ------------ |
 | MIPS I            | Supported ✅ |
 | MIPS II           | Supported ✅ |
-| MIPS III          | WIP ⚠️       |
+| MIPS III          | Supported ✅ |
 | MIPS III (32-Bit) | Supported ✅ |
-| MIPS IV           | WIP ⚠️       |
+| MIPS IV           | Supported ✅ |
 | MIPS IV (32-Bit)  | Supported ✅ |
-| MIPS V            | WIP ⚠️       |
+| MIPS V            | Supported ✅ |
 | MIPS V (32-Bit)   | Supported ✅ |
 
 ### "Modern" MIPS
 | Version           | Zarem Status |
 | ----------------- | ------------ |
 | MIPS32 Release 1  | Supported ✅ |
-| MIPS64 Release 1  | WIP ⚠️       |
+| MIPS64 Release 1  | Supported ✅ |
 | MIPS32 Release 2  | Supported ✅ |
-| MIPS64 Release 2  | WIP ⚠️       |
+| MIPS64 Release 2  | Supported ✅ |
 | MIPS32 Release 3  | Planned ⏳   |
 | MIPS64 Release 3  | Planned ⏳   |
 | MIPS32 Release 5  | Planned ⏳   |
