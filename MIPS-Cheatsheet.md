@@ -1,4 +1,15 @@
-# Real Instructions
+# Register Encoding Table
+
+| Encoding Table | 000     | 001   | 010   | 011   | 100   | 101   | 110   | 111   |
+| -------------- | ------- | ----- | ----- | ----- | ----- | ----- | ----- | ----- |
+| 00             | `$zero` | `$at` | `$v0` | `$v1` | `$a0` | `$a1` | `$a2` | `$a3` |      
+| 01             | `$t0`   | `$t1` | `$t2` | `$t3` | `$t4` | `$t5` | `$t6` | `$t7` |
+| 10             | `$s0`   | `$s1` | `$s2` | `$s3` | `$s4` | `$s5` | `$s6` | `$s7` |
+| 11             | `$t8`   | `$t9` | `$k0` | `$k1` | `$gp` | `$sp` | `$fp` | `$ra` |
+
+# MIPS Instruction List
+
+### Real Instructions
 
 | Instruction Name | Arg Pattern    | Version Added | Version Removed | Assembler Support | Emulator Support |
 | ----------- | ------------------- | --------------| --------------- | ----------------- | ---------------- |
@@ -145,11 +156,12 @@
 | xor         | $rd, $rs, $rt       | MIPS I        |                 | Yes ✅            | Yes ✅          |
 | xori        | $rd, $rs, immediate | MIPS I        |                 | Yes ✅            | Yes ✅          |
 
-**`recip.fmt` was added in MIPS IV, then removed for MIPS32 Release 1 (though available in MIPS64 Release 1), then restored to both MIPS32 and MIPS64 in Release 2. In Zarem it is simply available in all versions greater than MIPS IV.*
+**`recip.fmt` was added in MIPS IV, then removed for MIPS32 Release 1 (though available in MIPS64 Release 1), then restored to both MIPS32 and MIPS64 in Release 2. In Zarem it is simply available starting in MIPS IV, then remains in all versions thereafter.*
 
 ***If this list is missing any MIPS instructions, please submit an issue with the name of the instruction(s)*
 
-# Pseudo-Instructions
+### Pseudo-Instructions
+
 | Instruction Name | Arg Pattern | MIPS Versions | 
 | ----------- | ------------- | ---------------- |
 | abs         | $rt, $rs | All |
