@@ -31,11 +31,3 @@ MIPS provides 32 general-purpose registers. While they are physically identical 
 
 For more information on register usages, visit the [Calling Conventions](https://github.com/Avid29/Zarem/wiki/MIPS-Calling-Conventions) page.
 
-## Register Encoding Table
-
-| Encoding Table | 000     | 001   | 010   | 011   | 100   | 101   | 110   | 111   |
-| -------------- | ------- | ----- | ----- | ----- | ----- | ----- | ----- | ----- |
-| 00             | `$zero` | `$at` | `$v0` | `$v1` | `$a0` | `$a1` | `$a2` | `$a3` |      
-| 01             | `$t0`   | `$t1` | `$t2` | `$t3` | `$t4` | `$t5` | `$t6` | `$t7` |
-| 10             | `$s0`   | `$s1` | `$s2` | `$s3` | `$s4` | `$s5` | `$s6` | `$s7` |
-| 11             | `$t8`   | `$t9` | `$k0` | `$k1` | `$gp` | `$sp` | `$fp` | `$ra` |
