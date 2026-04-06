@@ -23,17 +23,17 @@ This trap handler works with `MIPS` and `RISC-V`.
 
 ### Syscall Table
 
-| Operation     | Syscall ID | Arg 0 | Arg 1 | Arg 2 | Result 0 | Float Arg | Float Result |
-| ------------- | ---------- | ----- | ----- | ----- | -------- | --------- | ------------ |
-| Print Integer | 1          | The integer to print | 
-| Read Integer  | 2          | | | | The read integer |
-| Print String  | 3          | Address of null-terminated string to print | | Encoding* |
-| Read String   | 4          | Address of input buffer | Buffer size | Encoding* |
-| Print Float   | 5          | | | | | The single-precision floating-point value to print |
-| Read Float    | 6          | | | | | | The read single-precision floating-point value|
-| Print Double  | 7          | | | | | The double-precision floating-point value to print |
-| Read Double   | 8          | | | | | | The read double-precision floating-point value|
-| Shutdown      | 9          | 
+| Operation     | Syscall ID | Description | Arguments & Results |
+| ------------- | ---------- | ----------- | ------------------- |
+| Print Integer | 1          | Prints an integer | **arg0** - The integer to print
+| Read Integer  | 2          | Reads an integer | **ret0** - The integer read 
+| Print String  | 3          | Prints a null-terminated string | **arg0** - Address of null-terminated string, **arg2** - The encoding of the string*
+| Read String   | 4          | Reads a null-terminated string to an input buffer | **arg0** - The buffer's address, **arg1** - The buffer's size | **arg2** - the encoding of the string*
+| Print Float   | 5          | Prints a single-precision floating-point value | **farg** - The float to print
+| Read Float    | 6          | Reads a single-precision floating-point value | **fret** - The float read
+| Print Double  | 7          | Prints a double-precision floating-point value | **farg** - The double to print
+| Read Double   | 8          | Reads a double-precision floating-point value | **fret** - The double read
+| Exit          | 9          | Ends the program
 
 \**Encoding: 0-ascii, 1-utf8, 2-utf16*
 
