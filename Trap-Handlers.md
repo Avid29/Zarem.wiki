@@ -33,6 +33,7 @@ This trap handler works with `MIPS` and `RISC-V`.
 | Read Float    | 6          | | | | | | The read single-precision floating-point value|
 | Print Double  | 7          | | | | | The double-precision floating-point value to print |
 | Read Double   | 8          | | | | | | The read double-precision floating-point value|
+| Shutdown      | 9          | 
 
 \**Encoding: 0-ascii, 1-utf8, 2-utf16*
 
