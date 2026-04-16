@@ -11,150 +11,150 @@
 
 ### Real Instructions
 
-| Instruction Name | Arg Pattern    | Version Added | Version Removed | Assembler Support | Emulator Support |
-| ----------- | ------------------- | --------------| --------------- | ----------------- | ---------------- |
-| abs.fmt     | $fd, $fs, $ft       | MIPS I        |                 | Yes ✅            | Yes ✅          |
-| add         | $rd, $rs, $rt       | MIPS I        |                 | Yes ✅            | Yes ✅          |
-| addi        | $rd, $rs, immediate | MIPS I        |                 | Yes ✅            | Yes ✅          |
-| addiu       | $rd, $rs, immediate | MIPS I        |                 | Yes ✅            | Yes ✅          |
-| addu        | $rd, $rs, $rt       | MIPS I        |                 | Yes ✅            | Yes ✅          |
-| addupc      | $rs, immediate      | MIPS R6       |                 | No ❌             | No ❌           | 
-| add.fmt     | $fd, $fs, $ft       | MIPS I        |                 | Yes ✅            | Yes ✅          |
-| and         | $rd, $rs, $rt       | MIPS I        |                 | Yes ✅            | Yes ✅          |
-| andi        | $rd, $rs, immediate | MIPS I        |                 | Yes ✅            | Yes ✅          |
-| beq         | $rs, $rt, offset    | MIPS I        |                 | Yes ✅            | Yes ✅          |
-| bgez        | $rs, offset         | MIPS I        |                 | Yes ✅            | Yes ✅          |
-| bgezall     | $rs, offset         | MIPS II       | MIPS R6         | Yes ✅            | Yes ✅          |
-| bgezl       | $rs, offset         | MIPS II       | MIPS R6         | Yes ✅            | Yes ✅          |
-| bgtz        | $rs, offset         | MIPS I        |                 | Yes ✅            | Yes ✅          |
-| bitswap     | $rd, $rt            | MIPS R6       |                 | No ❌             | No ❌           | 
-| blez        | $rs, offset         | MIPS I        |                 | Yes ✅            | Yes ✅          |
-| bltz        | $rs, offset         | MIPS I        |                 | Yes ✅            | Yes ✅          |
-| bltzall     | $rs, offset         | MIPS II       | MIPS R6         | Yes ✅            | Yes ✅          |
-| bltzl       | $rs, offset         | MIPS II       | MIPS R6         | Yes ✅            | Yes ✅          |
-| bne         | $rs, $rt, offset    | MIPS I        |                 | Yes ✅            | Yes ✅          |
-| break       | none                | MIPS I        |                 | Yes ✅            | Yes ✅          |
-| ceil.L.fmt  | $fd, $fs            | MIPS III      |                 | Yes ✅            | Yes ✅          |
-| ceil.W.fmt  | $fd, $fs            | MIPS I        |                 | Yes ✅            | Yes ✅          |
-| clo         | $rd, $rs            | MIPS R1       | MIPS R6         | Yes ✅            | Yes ✅          |
-| clz         | $rd, $rs            | MIPS R1       | MIPS R6         | Yes ✅            | Yes ✅          |
-| cvt.D.fmt   | $fd, $fs            | MIPS I        |                 | Yes ✅            | Yes ✅          |
-| cvt.L.fmt   | $fd, $fs            | MIPS III      |                 | Yes ✅            | Yes ✅          |
-| cvt.S.fmt   | $fd, $fs            | MIPS I        |                 | Yes ✅            | Yes ✅          |
-| cvt.W.fmt   | $fd, $fs            | MIPS I        |                 | Yes ✅            | Yes ✅          |
-| deret       | none                | MIPS R1       |                 | Yes ✅            | Yes ✅          |
-| di          | none                | MIPS R2       |                 | Yes ✅            | Yes ✅          |
-| di          | $rt                 | MIPS I        |                 | Yes ✅            | Yes ✅          |
-| div         | $rs, $rt            | MIPS I        |                 | Yes ✅            | Yes ✅          | 
-| divu        | $rs, $rt            | MIPS I        |                 | Yes ✅            | Yes ✅          |
-| div.fmt     | $fd, $fs, $ft       | MIPS I        |                 | Yes ✅            | Yes ✅          | 
-| ei          | none                | MIPS I        |                 | Yes ✅            | Yes ✅          |
-| ei          | $rt                 | MIPS I        |                 | Yes ✅            | Yes ✅          |
-| eret        | none                | MIPS I        |                 | Yes ✅            | Yes ✅          |
-| ext         | $rt, $rs, size, pos | MIPS R2       |                 | Yes ✅            | Yes ✅          |
-| floor.L.fmt | $fd, $fs            | MIPS III      |                 | Yes ✅            | Yes ✅          |
-| floor.W.fmt | $fd, $fs            | MIPS II       |                 | Yes ✅            | Yes ✅          |
-| ins         | $rt, $rs, size, pos | MIPS R2       |                 | Yes ✅            | Yes ✅          |
-| j           | address             | MIPS I        |                 | Yes ✅            | Yes ✅          |
-| jal         | address             | MIPS I        |                 | Yes ✅            | Yes ✅          |
-| jalr        | $rs                 | MIPS I        |                 | Yes ✅            | Yes ✅          |
-| jalx        | address             | MIPS I        |                 | Yes ✅            | Yes ✅          |
-| jr          | $rs                 | MIPS I        |                 | Yes ✅            | Yes ✅          |
-| lb          | $rt, offset($rs)    | MIPS I        |                 | Yes ✅            | Yes ✅          |
-| lbh         | $rt, offset($rs)    | MIPS I        |                 | Yes ✅            | Yes ✅          |
-| ldc1        | $ft, offset($rs)    | MIPS I        |                 | Yes ✅            | No ❌           |
-| ldc2        | $rt, offset($rs)    | MIPS I        |                 | No ❌             | No ❌           |
-| ldxc1       | $fd, $rt($rs)       | MIPS I        |                 | Yes ✅            | No ❌           |
-| lh          | $rt, offset($rs)    | MIPS I        |                 | Yes ✅            | Yes ✅          |
-| lhu         | $rt, offset($rs)    | MIPS I        |                 | Yes ✅            | Yes ✅          |
-| lw          | $rt, offset($rs)    | MIPS I        |                 | Yes ✅            | Yes ✅          |
-| lwc1        | $ft, offset($rs)    | MIPS I        |                 | Yes ✅            | No ❌           |
-| lwc2        | $rt, offset($rs)    | MIPS I        |                 | No ❌             | No ❌           |
-| lwxc1       | $fd, $rt($rs)       | MIPS I        |                 | Yes ✅            | No ❌           |
-| lui         | $rt, immediate      | MIPS I        |                 | Yes ✅            | Yes ✅          |
-| madd        | $rs, $rt            | MIPS R1       | MIPS R6         | Yes ✅            | Yes ✅          |
-| maddu       | $rs, $rt            | MIPS R1       | MIPS R6         | Yes ✅            | Yes ✅          |
-| madd.fmt    | $fd, $fr, $fs, $ft  | MIPS I        |                 | Yes ✅            | No ❌           |
-| mfc0        | $rt, $rd            | MIPS I        |                 | Yes ✅            | Yes ✅          |
-| mfc0        | $rt, $rd, select    | MIPS I        |                 | No ❌             | No ❌           |
-| mfc1        | $rt, $rd            | MIPS I        |                 | Yes ✅            | Yes ✅          |
-| mtc0        | $rt, $rd            | MIPS I        |                 | Yes ✅            | Yes ✅          |
-| mtc0        | $rt, $rd, select    | MIPS I        |                 | No ❌             | No ❌           |
-| mtc1        | $rt, $rd            | MIPS I        |                 | Yes ✅            | Yes ✅          |
-| mfhi        | $rd                 | MIPS I        |                 | Yes ✅            | Yes ✅          |
-| mflo        | $rd                 | MIPS I        |                 | Yes ✅            | Yes ✅          |
-| mthi        | $rs                 | MIPS I        |                 | Yes ✅            | Yes ✅          |
-| mtlo        | $rs                 | MIPS I        |                 | Yes ✅            | Yes ✅          |
-| movf.fmt    | $fd, $fs, cc        | MIPS I        | MIPS R6         | No ❌             | No ❌           |
-| movn        | $rd, $rs, $rt       | MIPS IV       | MIPS R6         | Yes ✅            | Yes ✅          |
-| movn.fmt    | $fd, $fs, $ft       | MIPS IV       | MIPS R6         | No ❌             | No ❌           |
-| movt        | $fd, $fs, cc        | MIPS I        | MIPS R6         | No ❌             | No ❌           |
-| movz        | $rd, $rs, $rt       | MIPS IV       | MIPS R6         | Yes ✅            | Yes ✅          |
-| movz.fmt    | $fd, $fs, $rt       | MIPS IV       | MIPS R6         | No ❌             | No ❌           |
-| msub        | $rs, $rt            | MIPS I        | MIPS R6         | Yes ✅            | Yes ✅          |
-| msubu       | $rs, $rt            | MIPS I        | MIPS R6         | Yes ✅            | Yes ✅          |
-| msub.fmt    | $fd, $fr, $fs, $ft  | MIPS I        |                 | Yes ✅            | No ❌           |
-| mul         | $rd, $rs, $rt       | MIPS I        |                 | Yes ✅            | Yes ✅          | 
-| mult        | $rs, $rt            | MIPS I        |                 | Yes ✅            | Yes ✅          | 
-| multu       | $rs, $rt            | MIPS I        |                 | Yes ✅            | Yes ✅          |
-| mul.fmt     | $fd, $fs, $ft       | MIPS I        |                 | Yes ✅            | Yes ✅          |
-| neg.fmt     | $fd, $fs, $ft       | MIPS I        |                 | Yes ✅            | Yes ✅          |
-| nmadd.fmt   | $fd, $fr, $fs, $ft  | MIPS I        |                 | Yes ✅            | No ❌           |
-| nmsub.fmt   | $fd, $fr, $fs, $ft  | MIPS I        |                 | Yes ✅            | No ❌           |
-| nor         | $rd, $rs, $rt       | MIPS I        |                 | Yes ✅            | Yes ✅          |
-| or          | $rd, $rs, $rt       | MIPS I        |                 | Yes ✅            | Yes ✅          |
-| ori         | $rd, $rs, immediate | MIPS I        |                 | Yes ✅            | Yes ✅          |
-| recip.fmt*  | $fd, $fs, $ft       | MIPS IV       |                 | Yes ✅            | Yes ✅          |
-| round.L.fmt | $fd, $fs, $ft       | MIPS III      |                 | Yes ✅            | Yes ✅          |
-| round.W.fmt | $fd, $fs, $ft       | MIPS II       |                 | Yes ✅            | Yes ✅          |
-| rsqrt.fmt   | $fd, $fs, $ft       | MIPS I        |                 | Yes ✅            | No ❌           |
-| sb          | $rt, offset($rs)    | MIPS I        |                 | Yes ✅            | Yes ✅          |
-| sdbbp       | code                | MIPS I        |                 | Yes ✅            | No ❌           |
-| sdc1        | $ft, offset($rs)    | MIPS I        |                 | Yes ✅            | No ❌           |
-| sdc2        | $rt, offset($rs)    | MIPS I        |                 | No ❌             | No ❌           |
-| sdxc1       | $fd, $rt($rs)       | MIPS I        |                 | Yes ✅            | No ❌           |
-| sh          | $rt, offset($rs)    | MIPS I        |                 | Yes ✅            | Yes ✅          |
-| sll         | $rd, $rt, sa        | MIPS I        |                 | Yes ✅            | Yes ✅          |
-| sllv        | $rd, $rt, $rs       | MIPS I        |                 | Yes ✅            | Yes ✅          |
-| slt         | $rd, $rs, $rt       | MIPS I        |                 | Yes ✅            | Yes ✅          |
-| sltu        | $rd, $rs, $rt       | MIPS I        |                 | Yes ✅            | Yes ✅          |
-| sqrt.fmt    | $fd, $fs, $ft       | MIPS I        |                 | Yes ✅            | Yes ✅          |
-| sra         | $rd, $rt, shift     | MIPS I        |                 | Yes ✅            | Yes ✅          | 
-| srav        | $rd, $rt, $rs       | MIPS I        |                 | Yes ✅            | Yes ✅          | 
-| srl         | $rd, $rt, sa        | MIPS I        |                 | Yes ✅            | Yes ✅          |
-| srlv        | $rd, $rt, $rs       | MIPS I        |                 | Yes ✅            | Yes ✅          |
-| sub         | $rd, $rs, $rt       | MIPS I        |                 | Yes ✅            | Yes ✅          | 
-| subu        | $rd, $rs, $rt       | MIPS I        |                 | Yes ✅            | Yes ✅          |
-| sub.fmt     | $fd, $fs, $ft       | MIPS I        |                 | Yes ✅            | Yes ✅          |
-| sw          | $rt, offset($rs)    | MIPS I        |                 | Yes ✅            | Yes ✅          |
-| swc1        | $ft, offset($rs)    | MIPS I        |                 | Yes ✅            | No ❌           |
-| swc2        | $rt, offset($rs)    | MIPS I        |                 | No ❌             | No ❌           |
-| swxc1       | $fd, $rt($rs)       | MIPS I        |                 | Yes ✅            | No ❌           |
-| sync        | none                | MIPS II       |                 | Yes ✅            | No ❌           |
-| syscall     | none                | MIPS I        |                 | Yes ✅            | Yes ✅          |
-| teq         | $rs, $rt            | MIPS II       |                 | Yes ✅            | Yes ✅          |
-| teqi        | $rs, immediate      | MIPS II       | MIPS R6         | Yes ✅            | Yes ✅          |
-| tge         | $rs, $rt            | MIPS II       |                 | Yes ✅            | Yes ✅          |
-| tgei        | $rs, immediate      | MIPS II       | MIPS R6         | Yes ✅            | Yes ✅          |
-| tgeiu       | $rs, immediate      | MIPS II       | MIPS R6         | Yes ✅            | Yes ✅          |
-| tgeu        | $rs, $rt            | MIPS II       |                 | Yes ✅            | Yes ✅          |
-| tlbp        | none                | MIPS I        |                 | Yes ✅            | No ❌           |
-| tlbr        | none                | MIPS I        |                 | Yes ✅            | No ❌           |
-| tlbwi       | none                | MIPS I        |                 | Yes ✅            | No ❌           |
-| tlbwr       | none                | MIPS I        |                 | Yes ✅            | No ❌           |
-| tlt         | $rs, $rt            | MIPS II       |                 | Yes ✅            | Yes ✅          |
-| tlti        | $rs, immediate      | MIPS II       | MIPS R6         | Yes ✅            | Yes ✅          |
-| tltiu       | $rs, immediate      | MIPS II       | MIPS R6         | Yes ✅            | Yes ✅          |
-| tltu        | $rs, $rt            | MIPS II       |                 | Yes ✅            | Yes ✅          |
-| tne         | $rs, $rt            | MIPS II       |                 | Yes ✅            | Yes ✅          |
-| tnei        | $rs, immediate      | MIPS II       | MIPS R6         | Yes ✅            | Yes ✅          |
-| trunc.L.fmt | $fd, $fs            | MIPS III      |                 | Yes ✅            | Yes ✅          |
-| trunc.W.fmt | $fd, $fs            | MIPS II       |                 | Yes ✅            | Yes ✅          |
-| wait        | none                | MIPS I        |                 | Yes ✅            | Yes ✅          |
-| wrpgpr      | $rd, $rt            | MIPS R2       |                 | Yes ✅            | No ❌           |
-| wsbh        | $rd, $rt            | MIPS R2       |                 | Yes ✅            | No ❌           |
-| xor         | $rd, $rs, $rt       | MIPS I        |                 | Yes ✅            | Yes ✅          |
-| xori        | $rd, $rs, immediate | MIPS I        |                 | Yes ✅            | Yes ✅          |
+| Instruction Name | Arg Pattern    | Version Added | Version Removed | Assembler Support | Emulator Support (Interpreted) | Emulator Support (JIT) |
+| ----------- | ------------------- | --------------| --------------- | ----------------- | ------------------------------ | ---------------------- |
+| abs.fmt     | $fd, $fs, $ft       | MIPS I        |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| add         | $rd, $rs, $rt       | MIPS I        |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| addi        | $rd, $rs, immediate | MIPS I        |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| addiu       | $rd, $rs, immediate | MIPS I        |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| addu        | $rd, $rs, $rt       | MIPS I        |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| addupc      | $rs, immediate      | MIPS R6       |                 | No ❌             | No ❌                         |  Not Yet Documented    | 
+| add.fmt     | $fd, $fs, $ft       | MIPS I        |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| and         | $rd, $rs, $rt       | MIPS I        |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| andi        | $rd, $rs, immediate | MIPS I        |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| beq         | $rs, $rt, offset    | MIPS I        |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| bgez        | $rs, offset         | MIPS I        |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| bgezall     | $rs, offset         | MIPS II       | MIPS R6         | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| bgezl       | $rs, offset         | MIPS II       | MIPS R6         | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| bgtz        | $rs, offset         | MIPS I        |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| bitswap     | $rd, $rt            | MIPS R6       |                 | No ❌             | No ❌                         |  Not Yet Documented    | 
+| blez        | $rs, offset         | MIPS I        |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| bltz        | $rs, offset         | MIPS I        |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| bltzall     | $rs, offset         | MIPS II       | MIPS R6         | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| bltzl       | $rs, offset         | MIPS II       | MIPS R6         | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| bne         | $rs, $rt, offset    | MIPS I        |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| break       | none                | MIPS I        |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| ceil.L.fmt  | $fd, $fs            | MIPS III      |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| ceil.W.fmt  | $fd, $fs            | MIPS I        |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| clo         | $rd, $rs            | MIPS R1       | MIPS R6         | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| clz         | $rd, $rs            | MIPS R1       | MIPS R6         | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| cvt.D.fmt   | $fd, $fs            | MIPS I        |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| cvt.L.fmt   | $fd, $fs            | MIPS III      |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| cvt.S.fmt   | $fd, $fs            | MIPS I        |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| cvt.W.fmt   | $fd, $fs            | MIPS I        |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| deret       | none                | MIPS R1       |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| di          | none                | MIPS R2       |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| di          | $rt                 | MIPS I        |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| div         | $rs, $rt            | MIPS I        |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    | 
+| divu        | $rs, $rt            | MIPS I        |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| div.fmt     | $fd, $fs, $ft       | MIPS I        |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    | 
+| ei          | none                | MIPS I        |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| ei          | $rt                 | MIPS I        |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| eret        | none                | MIPS I        |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| ext         | $rt, $rs, size, pos | MIPS R2       |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| floor.L.fmt | $fd, $fs            | MIPS III      |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| floor.W.fmt | $fd, $fs            | MIPS II       |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| ins         | $rt, $rs, size, pos | MIPS R2       |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| j           | address             | MIPS I        |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| jal         | address             | MIPS I        |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| jalr        | $rs                 | MIPS I        |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| jalx        | address             | MIPS I        |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| jr          | $rs                 | MIPS I        |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| lb          | $rt, offset($rs)    | MIPS I        |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| lbh         | $rt, offset($rs)    | MIPS I        |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| ldc1        | $ft, offset($rs)    | MIPS I        |                 | Yes ✅            | No ❌                         |  Not Yet Documented    |
+| ldc2        | $rt, offset($rs)    | MIPS I        |                 | No ❌             | No ❌                         |  Not Yet Documented    |
+| ldxc1       | $fd, $rt($rs)       | MIPS I        |                 | Yes ✅            | No ❌                         |  Not Yet Documented    |
+| lh          | $rt, offset($rs)    | MIPS I        |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| lhu         | $rt, offset($rs)    | MIPS I        |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| lw          | $rt, offset($rs)    | MIPS I        |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| lwc1        | $ft, offset($rs)    | MIPS I        |                 | Yes ✅            | No ❌                         |  Not Yet Documented    |
+| lwc2        | $rt, offset($rs)    | MIPS I        |                 | No ❌             | No ❌                         |  Not Yet Documented    |
+| lwxc1       | $fd, $rt($rs)       | MIPS I        |                 | Yes ✅            | No ❌                         |  Not Yet Documented    |
+| lui         | $rt, immediate      | MIPS I        |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| madd        | $rs, $rt            | MIPS R1       | MIPS R6         | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| maddu       | $rs, $rt            | MIPS R1       | MIPS R6         | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| madd.fmt    | $fd, $fr, $fs, $ft  | MIPS I        |                 | Yes ✅            | No ❌                         |  Not Yet Documented    |
+| mfc0        | $rt, $rd            | MIPS I        |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| mfc0        | $rt, $rd, select    | MIPS I        |                 | No ❌             | No ❌                         |  Not Yet Documented    |
+| mfc1        | $rt, $rd            | MIPS I        |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| mtc0        | $rt, $rd            | MIPS I        |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| mtc0        | $rt, $rd, select    | MIPS I        |                 | No ❌             | No ❌                         |  Not Yet Documented    |
+| mtc1        | $rt, $rd            | MIPS I        |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| mfhi        | $rd                 | MIPS I        |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| mflo        | $rd                 | MIPS I        |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| mthi        | $rs                 | MIPS I        |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| mtlo        | $rs                 | MIPS I        |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| movf.fmt    | $fd, $fs, cc        | MIPS I        | MIPS R6         | No ❌             | No ❌                         |  Not Yet Documented    |
+| movn        | $rd, $rs, $rt       | MIPS IV       | MIPS R6         | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| movn.fmt    | $fd, $fs, $ft       | MIPS IV       | MIPS R6         | No ❌             | No ❌                         |  Not Yet Documented    |
+| movt        | $fd, $fs, cc        | MIPS I        | MIPS R6         | No ❌             | No ❌                         |  Not Yet Documented    |
+| movz        | $rd, $rs, $rt       | MIPS IV       | MIPS R6         | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| movz.fmt    | $fd, $fs, $rt       | MIPS IV       | MIPS R6         | No ❌             | No ❌                         |  Not Yet Documented    |
+| msub        | $rs, $rt            | MIPS I        | MIPS R6         | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| msubu       | $rs, $rt            | MIPS I        | MIPS R6         | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| msub.fmt    | $fd, $fr, $fs, $ft  | MIPS I        |                 | Yes ✅            | No ❌                         |  Not Yet Documented    |
+| mul         | $rd, $rs, $rt       | MIPS I        |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    | 
+| mult        | $rs, $rt            | MIPS I        |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    | 
+| multu       | $rs, $rt            | MIPS I        |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| mul.fmt     | $fd, $fs, $ft       | MIPS I        |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| neg.fmt     | $fd, $fs, $ft       | MIPS I        |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| nmadd.fmt   | $fd, $fr, $fs, $ft  | MIPS I        |                 | Yes ✅            | No ❌                         |  Not Yet Documented    |
+| nmsub.fmt   | $fd, $fr, $fs, $ft  | MIPS I        |                 | Yes ✅            | No ❌                         |  Not Yet Documented    |
+| nor         | $rd, $rs, $rt       | MIPS I        |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| or          | $rd, $rs, $rt       | MIPS I        |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| ori         | $rd, $rs, immediate | MIPS I        |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| recip.fmt*  | $fd, $fs, $ft       | MIPS IV       |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| round.L.fmt | $fd, $fs, $ft       | MIPS III      |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| round.W.fmt | $fd, $fs, $ft       | MIPS II       |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| rsqrt.fmt   | $fd, $fs, $ft       | MIPS I        |                 | Yes ✅            | No ❌                         |  Not Yet Documented    |
+| sb          | $rt, offset($rs)    | MIPS I        |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| sdbbp       | code                | MIPS I        |                 | Yes ✅            | No ❌                         |  Not Yet Documented    |
+| sdc1        | $ft, offset($rs)    | MIPS I        |                 | Yes ✅            | No ❌                         |  Not Yet Documented    |
+| sdc2        | $rt, offset($rs)    | MIPS I        |                 | No ❌             | No ❌                         |  Not Yet Documented    |
+| sdxc1       | $fd, $rt($rs)       | MIPS I        |                 | Yes ✅            | No ❌                         |  Not Yet Documented    |
+| sh          | $rt, offset($rs)    | MIPS I        |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| sll         | $rd, $rt, sa        | MIPS I        |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| sllv        | $rd, $rt, $rs       | MIPS I        |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| slt         | $rd, $rs, $rt       | MIPS I        |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| sltu        | $rd, $rs, $rt       | MIPS I        |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| sqrt.fmt    | $fd, $fs, $ft       | MIPS I        |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| sra         | $rd, $rt, shift     | MIPS I        |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    | 
+| srav        | $rd, $rt, $rs       | MIPS I        |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    | 
+| srl         | $rd, $rt, sa        | MIPS I        |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| srlv        | $rd, $rt, $rs       | MIPS I        |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| sub         | $rd, $rs, $rt       | MIPS I        |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    | 
+| subu        | $rd, $rs, $rt       | MIPS I        |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| sub.fmt     | $fd, $fs, $ft       | MIPS I        |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| sw          | $rt, offset($rs)    | MIPS I        |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| swc1        | $ft, offset($rs)    | MIPS I        |                 | Yes ✅            | No ❌                         |  Not Yet Documented    |
+| swc2        | $rt, offset($rs)    | MIPS I        |                 | No ❌             | No ❌                         |  Not Yet Documented    |
+| swxc1       | $fd, $rt($rs)       | MIPS I        |                 | Yes ✅            | No ❌                         |  Not Yet Documented    |
+| sync        | none                | MIPS II       |                 | Yes ✅            | No ❌                         |  Not Yet Documented    |
+| syscall     | none                | MIPS I        |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| teq         | $rs, $rt            | MIPS II       |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| teqi        | $rs, immediate      | MIPS II       | MIPS R6         | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| tge         | $rs, $rt            | MIPS II       |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| tgei        | $rs, immediate      | MIPS II       | MIPS R6         | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| tgeiu       | $rs, immediate      | MIPS II       | MIPS R6         | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| tgeu        | $rs, $rt            | MIPS II       |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| tlbp        | none                | MIPS I        |                 | Yes ✅            | No ❌                         |  Not Yet Documented    |
+| tlbr        | none                | MIPS I        |                 | Yes ✅            | No ❌                         |  Not Yet Documented    |
+| tlbwi       | none                | MIPS I        |                 | Yes ✅            | No ❌                         |  Not Yet Documented    |
+| tlbwr       | none                | MIPS I        |                 | Yes ✅            | No ❌                         |  Not Yet Documented    |
+| tlt         | $rs, $rt            | MIPS II       |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| tlti        | $rs, immediate      | MIPS II       | MIPS R6         | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| tltiu       | $rs, immediate      | MIPS II       | MIPS R6         | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| tltu        | $rs, $rt            | MIPS II       |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| tne         | $rs, $rt            | MIPS II       |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| tnei        | $rs, immediate      | MIPS II       | MIPS R6         | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| trunc.L.fmt | $fd, $fs            | MIPS III      |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| trunc.W.fmt | $fd, $fs            | MIPS II       |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| wait        | none                | MIPS I        |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| wrpgpr      | $rd, $rt            | MIPS R2       |                 | Yes ✅            | No ❌                         |  Not Yet Documented    |
+| wsbh        | $rd, $rt            | MIPS R2       |                 | Yes ✅            | No ❌                         |  Not Yet Documented    |
+| xor         | $rd, $rs, $rt       | MIPS I        |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
+| xori        | $rd, $rs, immediate | MIPS I        |                 | Yes ✅            | Yes ✅                        |  Not Yet Documented    |
 
 **`recip.fmt` was added in MIPS IV, then removed for MIPS32 Release 1 (though available in MIPS64 Release 1), then restored to both MIPS32 and MIPS64 in Release 2. In Zarem it is simply available starting in MIPS IV, then remains in all versions thereafter.*
 
