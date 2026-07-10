@@ -44,20 +44,21 @@ hello_world_str:
 ### 3. The Print Syscall
 To output text, we interface with Zarem's trap handler using a syscall. To print:
 
-* Load the Service Code (`4`) into register `$v0`.
+* Load the Service Code (`3`) into register `$v0`.
 * Load the Memory Address of your string into register `$a0`.
 
 ```asm
 la   $a0, hello_world_str  # Load address of the string
-xori $v0, $zero, 4         # Service code 4: Print String
+la   $a2, 0                # Specify ASCII encoding for printing
+xori $v0, $zero, 3         # Service code 3: Print String
 syscall
 ```
 
 ### 4. Exiting Gracefully
-If you don't explicitly stop the CPU, it will continue executing whatever bits are left in memory, leading to crashes or "undefined behavior." Use syscall `10` to terminate the process.
+If you don't explicitly stop the CPU, it will continue executing whatever bits are left in memory, leading to crashes or "undefined behavior." Use syscall `9` to terminate the process.
 
 ```asm
-xori $v0, $zero, 10        # Service code 10: Exit
+xori $v0, $zero, 9        # Service code 9: Exit
 syscall
 ```
 ## Final Code Implementation
@@ -70,11 +71,12 @@ Combine the segments above into a single file (e.g., `main.asm`). Note that the 
 entry:
     # Print the string to console
     la   $a0, hello_world_str
-    xori $v0, $zero, 4
+    la   $a2, 0
+    xori $v0, $zero, 3
     syscall
 
     # Exit the program gracefully
-    xori $v0, $zero, 10
+    xori $v0, $zero, 9
     syscall
 
 .data
