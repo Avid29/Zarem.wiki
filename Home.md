@@ -7,9 +7,9 @@ New to Zarem? Learn how to create your first project, configure your MIPS versio
 
 ### 📚 Language Reference
 
-* [Instruction Set](https://github.com/Avid29/Zarem/wiki/MIPS-Instructions-List): A complete list of supported MIPS instructions and their versions.
+* [MIPS Overview](https://github.com/Avid29/Zarem/wiki/MIPS): An overview of MIPS versions, register usages, and calling conventions.
+* [MIPS Cheatsheet](https://github.com/Avid29/Zarem/wiki/MIPS-Cheatsheet): A list of all MIPS instructions, and in which versions they exist.
 * _TODO:_ Directives: How to use .data, .text, .byte, and other assembler directives.
-* [Register Map](https://github.com/Avid29/Zarem/wiki/MIPS-Register-Map): A guide to register usage and naming conventions.
 
 ⚙️ Emulator & System
 * [Syscall Table](https://github.com/Avid29/Zarem/wiki/Syscall-Table): Documentation for I/O, file handling, and process control.
