@@ -16,7 +16,7 @@ New to Zarem? Learn how to create your first project, configure your MIPS versio
 * _TODO:_ ELF Format: Details on how Zarem handles Executable and Linkable Format outputs. 
 
 ### ❤️ Support the Project
-Zarem is an open-source project developed and maintained by Avid29. The continued development of this IDE, including support for additional architectures, debugging tool advancements, performance updates, and new highly detailed visualization features, is supported entirely by the generosity of our community.
+Zarem is an open-source project developed and maintained by [Avid29](https://github.com/Avid29). The continued development of this IDE, including support for additional architectures, debugging tool advancements, performance updates, and new highly detailed visualization features, is supported entirely by the generosity of our community.
 
 #### Sponsorships
 If you or your organization find Zarem useful, please consider becoming a sponsor.
