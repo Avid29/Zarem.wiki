@@ -2,7 +2,7 @@
 
 ### MIPS ISA (The Classic Era)
 
-The original MIPS versions were cumulative; each new version generally added instructions while maintaining backward compatibility. The most significant jump occurred between MIPS II and MIPS III, when the architecture expanded the register size and addressing space from 32-bit to 64-bit. A new set of double-word instructions were also added for arithmetic operations while leaving the original 32-bit to maintain backwards compatibility.
+The original MIPS versions were cumulative; each new version generally added instructions while maintaining backward compatibility. The most significant jump occurred between MIPS II and MIPS III, when the architecture expanded the register size and addressing space from 32-bit to 64-bit. A new set of double-word instructions were also added for arithmetic operations while leaving the original 32-bit arithmetic operations the same to maintain backwards compatibility.
 
 Each of these versions are supported by Zarem.
 
