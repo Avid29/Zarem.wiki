@@ -6,10 +6,10 @@ RISC-V is designed around a minimal, fixed, base ISA surrounded by optional stan
 
 The table below shows Zarem's support for 
 
-| Version           | RV32 (32-bit)           | RV64 (64-bit)          | RV128 (128-bit)          |
-| ----------------- | ----------------------- | ---------------------- | ------------------------ |
-| Standard (`I`)    | Supported ✅ (`RV32I`) | Supported ✅ (`RV64I`) | Supported* ✅ (`RV128I`) |
-| Embedded (`E`)    | Planned ⏳(`RV32E`)    | Planned ⏳(`RV64E`)    | N/A                      |
+| Version           | RV32 (32-bit) | RV64 (64-bit) | RV128 (128-bit) |
+| ----------------- | ------------- | ------------- | --------------- |
+| Standard (`I`)    | Supported ✅ | Supported ✅  | Supported* ✅   |
+| Embedded (`E`)    | Planned ⏳   | Planned ⏳    | N/A             |
 
 \* *RV128 is currently not supported using Just-In-Time (JIT) emulation.*
 
