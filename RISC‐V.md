@@ -8,14 +8,38 @@ The table below shows Zarem's support for
 
 | Version           | RV32 (32-bit)           | RV64 (64-bit)          | RV128 (128-bit)          |
 | ----------------- | ----------------------- | ---------------------- | ------------------------ |
-| Standard (`I`)    | Supported ✅ (`RV32I`) | Supported ✅ (`RV64I`) | Supported ✅ (`RV128I`)* |
+| Standard (`I`)    | Supported ✅ (`RV32I`) | Supported ✅ (`RV64I`) | Supported* ✅ (`RV128I`) |
 | Embedded (`E`)    | Planned ⏳(`RV32E`)    | Planned ⏳(`RV64E`)    | N/A                      |
 
 \* *RV128 is currently not supported using Just-In-Time (JIT) emulation.*
 
 ### Extensions
 
-TODO
+RISC-V capabilities are extended using standardized modules, most of which are labelled simply with a letter. A standard collection of extensions (`I`, `M`, `A`, `F`, `D` `Zifencei`, and `Zicsr`) is collectively known as the `G` general purpose extension.
+
+| Extension Alias | Name / Description                          | Supported   |
+| --------------- | ------------------------------------------- | ----------- |
+| I               | Base Integer Instructions                   | Yes ✅     |
+| A               | Atomic Instructions                         | Planned ⏳ |
+| B               | Bit Manipulation                            | Planned ⏳ |
+| C               | Compressed Instructions (16-bit encoding)   | Planned ⏳ |
+| D               | Double-Precision Floating-Point             | Yes ✅     |
+| F               | Single-Precision Floating-Point             | Yes ✅     |
+| G               | General-Purpose ISA (`IMAFDZicsr_Zifencei`) | WIP ⚠️     |
+| H               | Hypervisor                                  | Planned ⏳ |
+| J               | Dynamically Translated Languages            | Planned ⏳ |
+| K               | Scalar Cryptography                         | Planned ⏳ |
+| L               | Decimal Floating-Point                      | Planned ⏳ |
+| M               | Integer Multiplication & Division           | Yes ✅     |
+| N               | User-Level Interrupts                       | Planned ⏳ |
+| P               | Packed SIMD                                 | Planned ⏳ |
+| Q               | Quadruple-Precision Floating-Point          | Planned ⏳ |
+| S               | Supervisor Mode                             | Planned ⏳ |
+| T               | Transactional Memory                        | Planned ⏳ |
+| V               | Vector Operations                           | Planned ⏳ |
+| Zicsr           | Control and Status Registers                | Planned ⏳ |
+| Zifencei        | Instruction-Fetch Fence                     | Planned ⏳ |
+| Zfh             | Half-Precision Floating-Point               | Planned ⏳ |
 
 # The RISC-V Register Set
 
