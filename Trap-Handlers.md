@@ -28,7 +28,7 @@ This trap handler works with `MIPS` and `RISC-V`.
 | Print Integer | 1          | Prints an integer | **arg0** - The integer to print
 | Read Integer  | 2          | Reads an integer | **ret0** - The integer read 
 | Print String  | 3          | Prints a null-terminated string | **arg0** - Address of null-terminated string<br>**arg2** - The encoding of the string*
-| Read String   | 4          | Reads a null-terminated string to an input buffer | **arg0** - The buffer's address<br>**arg1** - The buffer's size<br>**arg2** - The encoding of the string
+| Read String   | 4          | Reads a null-terminated string to an input buffer | **arg0** - The buffer's address<br>**arg1** - The buffer's size<br>**arg2** - The encoding of the string*
 | Print Float   | 5          | Prints a single-precision floating-point value | **farg** - The float to print
 | Read Float    | 6          | Reads a single-precision floating-point value | **fret** - The float read
 | Print Double  | 7          | Prints a double-precision floating-point value | **farg** - The double to print
