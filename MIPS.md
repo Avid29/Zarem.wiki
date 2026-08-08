@@ -31,20 +31,16 @@ MIPS provides 32 general-purpose registers. While they are physically identical 
 
 ### Function Arguments and Results
 * Return **Values** (`$v0` and `$v1`): Used to return values from a function. `$v0` is also used to specify the service code for syscall operations.
-
 * **Arguments** (`$a0` - `$a3`): Used to pass the first four arguments to a function. Additional arguments are typically passed via the stack.
 
 ### Temporary vs. Saved Registers
 * **Temporary** Registers (`$t0` - `$t9`): These are "caller-saved." A function can use these freely, but their values are not guaranteed to remain the same after calling another function (subroutine).
-
 * **Saved** Registers (`$s0` - `$s7`): These are "callee-saved." If a function intends to use these registers, it must first save the original values (usually on the stack) and restore them before returning.
 
 ### Special Purpose Registers
 
 * **Assembler Temporary** (`$at`): Reserved for the assembler. This register may be overwritten by pseudo-instructions (like la or li) to handle large immediate values or address calculations. It should generally be avoided in manual coding.
-
 * **Kernel** Registers (`$k0` and `$k1`): Reserved for use by the operating system or trap handler. These should not be used by user programs.
-
 * **Return Address** (`$ra`): Stores the return address when an "and link" (`jal`, `bltzal`, etc) instruction is executed.
 
 ### Pointer Registers
