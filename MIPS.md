@@ -27,7 +27,7 @@ Below is the table for which of these versions are currently supported by Zarem.
 MIPS provides 32 general-purpose registers. While they are physically identical (except for `$zero`), software conventions dictate how each should be used to ensure compatibility between different modules and functions.
 
 ### The Zero Register
-* The Zero Register (`$zero` / `$0`): Always holds the value `0`. Any attempt to write to this register is discarded. It is frequently used for clearing other registers or as a base for absolute addressing.
+* The **Zero** Register (`$zero` / `$0`): Always holds the value `0`. Any attempt to write to this register is discarded. It is frequently used for clearing other registers or as a base for absolute addressing.
 
 ### Function Arguments and Results
 * Return **Values** (`$v0` and `$v1`): Used to return values from a function. `$v0` is also used to specify the service code for syscall operations.
