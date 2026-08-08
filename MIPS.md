@@ -49,5 +49,3 @@ MIPS provides 32 general-purpose registers. While they are physically identical 
 * **Stack Pointer** (`$sp`): Points to the location on the top of the stack. The stack usually grows upwards (downwards in memory address), meaning a 4 byte **allocation** subtracts 4 from the stack pointer.
 * **Frame Pointer** (`$fp`): Used to track the start of a function's stack frame. Often used as a stable reference when the stack pointer changes.
 
-For more information on register usages, skip to [Calling Conventions]().
-
