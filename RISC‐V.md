@@ -2,11 +2,16 @@
 
 ### Base ISAs
 
-TODO
+RISC-V is designed around a minimal, fixed, base ISA surrounded by optional standard extensions. The base instruction set is strictly defined by register bit-width and target environment (standard vs. reduced-register embedded). Base specifications are frozen to guarantee long-term stability and backwards compatibility.
 
-#### Embedded variants
+The table below shows Zarem's support for 
 
-TODO:
+| Version           | RV32 (32-bit)           | RV64 (64-bit)          | RV128 (128-bit)          |
+| ----------------- | ----------------------- | ---------------------- | ------------------------ |
+| Standard (`I`)    | Supported ✅ (`RV32I`) | Supported ✅ (`RV64I`) | Supported ✅ (`RV128I`)* |
+| Embedded (`E`)    | Planned ⏳(`RV32E`)    | Planned ⏳(`RV64E`)    | N/A                      |
+
+\* *RV128 is currently not supported using Just-In-Time (JIT) emulation.*
 
 ### Extensions
 
