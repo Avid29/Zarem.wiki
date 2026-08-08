@@ -13,7 +13,7 @@ Each of these versions are supported by Zarem.
 
 ### MIPS32 & MIPS64 (The "Modern" Era)
 
-In 1999, MIPS Technologies consolidated the previous versions into two distinct tracks: MIPS32 (for embedded/32-bit) and MIPS64 (for high-performance/64-bit). This era is defined by "Releases" rather than Roman numerals. Until release 6, these versions also maintained backwards compatibility with both the classic released and each other.
+In 1999, MIPS Technologies consolidated the previous versions into two distinct tracks: MIPS32 (for embedded/32-bit) and MIPS64 (for high-performance/64-bit). This era is defined by "Releases" rather than Roman numerals. Until release 6, these versions also maintained backwards compatibility with both the classic releases and each other.
 
 Below is the table for which of these versions are currently supported by Zarem.
 
