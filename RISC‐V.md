@@ -49,20 +49,20 @@ RISC-V provides 32 general-purpose registers for standard profiles (or 16 regist
 * The Zero Register (`zero` / `x0`): Hardwired to always hold the value `0`. Any write operations to `x0` are silently discarded. It is used to synthesize instructions, (such as `nop`, `mv`, or `j`) and simplifies immediate comparisons and zeroing.
 
 ### Return Address
-* Return Address (`ra`): Stores the return address when executing jump-and-link instructions (`jal`, `jalr`). It is caller-saved if the function makes nested calls.
+* **Return Address** (`ra`): Stores the return address when executing jump-and-link instructions (`jal`, `jalr`). It is caller-saved if the function makes nested calls.
 
 ### Pointer Registers
-* Stack Pointer (`sp`): Points to the current top of the stack. By convention, the stack grows downwards (toward lower memory addresses), so a 16-byte allocation subtracts 16 from `sp`. Stack alignment must be maintained on 16-byte boundaries to ensure compatibility with standard calling conventions and floating-point/vector data types.
-* Global Pointer (`gp`): Points to the middle of a 4KiB region in the static data section, allowing efficient `gp`-relative relaxed addressing for global variables.
+* **Stack Pointer** (`sp`): Points to the current top of the stack. By convention, the stack grows downwards (toward lower memory addresses), so a 16-byte allocation subtracts 16 from `sp`. Stack alignment must be maintained on 16-byte boundaries to ensure compatibility with standard calling conventions and floating-point/vector data types.
+* **Global Pointer** (`gp`): Points to the middle of a 4KiB region in the static data section, allowing efficient `gp`-relative relaxed addressing for global variables.
 * Thread Pointer (`tp`): Points to the thread-local storage (TLS) data structure for the currently executing thread.
-* Frame Pointer (`fp`): Points to the start of a function's stack frame.
+* **Frame Pointer** (`fp`): Points to the start of a function's stack frame.
   * *Note*: Shares the physical register `x8` with `s0`. If frame pointers are disabled by the compiler optimization flags, this register is freed up for general use as saved register `s0`.
 
 ### Temporary vs. Saved Registers
-* Temporary Registers (`t0` - `t6`): These are caller-saved. Functions can overwrite these freely without preserving their values across calls.
-* Saved Registers (`s0` - `s11`): These are callee-saved. If a function modifies any of these registers, it must save their original values to the stack and restore them before returning.
+* **Temporary** Registers (`t0` - `t6`): These are caller-saved. Functions can overwrite these freely without preserving their values across calls.
+* **Saved** Registers (`s0` - `s11`): These are callee-saved. If a function modifies any of these registers, it must save their original values to the stack and restore them before returning.
   * *Note*: The `s0` register s0 double-functions as the Frame Pointer (`fp`) when frame pointers are enabled by the compiler.
 
 ### Argument and Result Register
-* Argument Registers (`a0` - `a7`): Used to pass up to 8 arguments into functions, as well as return values. Any remaining arguments are passed via the stack.
+* **Argument** Registers (`a0` - `a7`): Used to pass up to 8 arguments into functions, as well as return values. Any remaining arguments are passed via the stack.
   * During an `ecall` (system call), `a7` holds the system call number, `a0` - `a6` hold the syscall argumnets, and `a0` holds the return value upon return.
