@@ -21,8 +21,8 @@ RISC-V capabilities are extended using standardized modules, most of which are l
 | --------------- | ------------------------------------------- | ----------- |
 | I               | Base Integer Instructions                   | Yes ✅     |
 | A               | Atomic Instructions                         | Planned ⏳ |
-| B               | Bit Manipulation                            | Planned ⏳ |
-| C               | Compressed Instructions (16-bit encoding)   | Planned ⏳ |
+| B               | Bit Manipulation (`Zba_Zbb_Zbs`)            | WIP ⚠️     |
+| C               | Compressed Instructions (16-bit encoding)   | WIP ⚠️     |
 | D               | Double-Precision Floating-Point             | Yes ✅     |
 | F               | Single-Precision Floating-Point             | Yes ✅     |
 | G               | General-Purpose ISA (`IMAFDZicsr_Zifencei`) | WIP ⚠️     |
@@ -37,9 +37,13 @@ RISC-V capabilities are extended using standardized modules, most of which are l
 | S               | Supervisor Mode                             | Planned ⏳ |
 | T               | Transactional Memory                        | Planned ⏳ |
 | V               | Vector Operations                           | Planned ⏳ |
+| Zba             | Bit Manipulation: Address Generation        | Planned ⏳ |
+| Zbb             | Basic Bit Manipulation                      | WIP ⚠️     |
+| Zbc             | Carry-less Multiplication                   | Planned ⏳ |
+| Zbs             | Single-Bit Manipulation                     | Planned ⏳ |
+| Zfh             | Half-Precision Floating-Point               | Planned ⏳ |
 | Zicsr           | Control and Status Registers                | Planned ⏳ |
 | Zifencei        | Instruction-Fetch Fence                     | Planned ⏳ |
-| Zfh             | Half-Precision Floating-Point               | Planned ⏳ |
 
 # The RISC-V Register Set
 
