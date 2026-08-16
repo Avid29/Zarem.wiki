@@ -18,7 +18,7 @@ When creating a project, you will need to specify the following:
 3. **MIPS Version:** Determines the available instruction set. See the [MIPS Instruction List](https://github.com/Avid29/Zarem/wiki/MIPS-Instructions-List) for compatibility details.
 4. **Module Format:** Currently, Zarem exclusively supports ELF (Executable and Linkable Format).
 
-## Tutorial: MIPS Hello World
+## Tutorial: Hello World
 
 Unlike high-level languages, MIPS requires manual management of memory and system calls. Because Zarem does not automatically link a startup module, you are responsible for defining both the entry point **and the exit logic**.
 
