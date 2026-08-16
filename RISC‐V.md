@@ -38,7 +38,7 @@ RISC-V capabilities are extended using standardized modules, most of which are l
 | T               | Transactional Memory                        | Planned ⏳ |
 | V               | Vector Operations                           | Planned ⏳ |
 | Zba             | Bit Manipulation: Address Generation        | Planned ⏳ |
-| Zbb             | Basic Bit Manipulation                      | WIP ⚠️     |
+| Zbb             | Basic Bit Manipulation                      | Yes ✅     |
 | Zbc             | Carry-less Multiplication                   | Planned ⏳ |
 | Zbs             | Single-Bit Manipulation                     | Planned ⏳ |
 | Zfh             | Half-Precision Floating-Point               | Planned ⏳ |
