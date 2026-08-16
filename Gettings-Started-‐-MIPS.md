@@ -15,7 +15,7 @@ To begin coding, you must first initialize a project environment. You can do thi
 When creating a project, you will need to specify the following:
 1. **Project Name:** The title of your work (a sub-folder will be created automatically).
 2. **Location:** The directory where your project files will reside.
-3. **MIPS Version:** Determines the available instruction set. See the [MIPS Instruction List](https://github.com/Avid29/Zarem/wiki/MIPS-Instructions-List) for compatibility details.
+3. **MIPS Version:** Determines the available instruction set. See the [MIPS Instruction List](https://github.com/Avid29/Zarem/wiki/MIPS-Cheatsheet#mips-instruction-list) for compatibility details.
 4. **Module Format:** Currently, Zarem exclusively supports ELF (Executable and Linkable Format).
 
 ## Tutorial: Hello World
