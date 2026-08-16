@@ -22,7 +22,7 @@ RISC-V capabilities are extended using standardized modules, most of which are l
 | I               | Base Integer Instructions                   | Yes ✅     |
 | A               | Atomic Instructions                         | Planned ⏳ |
 | B               | Bit Manipulation (`Zba_Zbb_Zbc_Zbs`)        | WIP ⚠️     |
-| C               | Compressed Instructions (16-bit encoding)   | WIP ⚠️     |
+| C               | Compressed Instructions (16-bit encoding)   | Yes ✅     |
 | D               | Double-Precision Floating-Point             | Yes ✅     |
 | F               | Single-Precision Floating-Point             | Yes ✅     |
 | G               | General-Purpose ISA (`IMAFDZicsr_Zifencei`) | WIP ⚠️     |
