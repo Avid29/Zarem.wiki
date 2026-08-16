@@ -1,6 +1,6 @@
-# Getting Started with Zarem
+# Getting Started with Zarem and MIPS
 
-Welcome to **Zarem**, a specialized IDE for MIPS assembly development and emulation. This guide will walk you through setting up your first project and executing a "Hello World" program.
+Welcome to **Zarem**, a specialized IDE for assembly development and emulation. This guide will walk you through setting up your first MIPS project and executing a "Hello World" program.
 
 ### Creating Your First Project
 
