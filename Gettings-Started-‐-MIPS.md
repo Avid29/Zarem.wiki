@@ -20,7 +20,7 @@ When creating a project, you will need to specify the following:
 
 ## Tutorial: Hello World
 
-Unlike high-level languages, MIPS requires manual management of memory and system calls. Because Zarem does not automatically link a startup module, you are responsible for defining both the entry point **and the exit logic**.
+Unlike high-level languages, assembly requires manual management of memory and system calls. Because Zarem does not automatically link a startup module, you are responsible for defining both the entry point **and the exit logic**.
 
 ### 1. Defining the Entry Point
 
