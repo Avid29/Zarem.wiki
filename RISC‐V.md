@@ -40,7 +40,7 @@ RISC-V capabilities are extended using standardized modules, most of which are l
 | Zba             | Bit Manipulation: Address Generation        | Yes ✅     |
 | Zbb             | Basic Bit Manipulation                      | Yes ✅     |
 | Zbc             | Carry-less Multiplication                   | Planned ⏳ |
-| Zbs             | Single-Bit Manipulation                     | Planned ⏳ |
+| Zbs             | Single-Bit Manipulation                     | Yes ✅     |
 | Zfh             | Half-Precision Floating-Point               | Planned ⏳ |
 | Zicsr           | Control and Status Registers                | Planned ⏳ |
 | Zifencei        | Instruction-Fetch Fence                     | Planned ⏳ |
