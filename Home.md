@@ -1,21 +1,17 @@
 # Welcome to the Zarem Wiki
 
-Zarem is a high-performance MIPS Assembler and Integrated Development Environment (IDE) designed for seamless emulation and binary generation. Whether you are a student learning assembly or a developer building custom MIPS modules, this wiki contains everything you need to get started.
+Zarem is an Integrated Development Environment (IDE) with a custom-built assembler and emulator suite, designed for a seamless experience writing, executing, and/or debugging assembly. Currently this wiki documents implemented target assemblies and which features are supported, in the future it will also contain info on developing new target assemblies or emulated devices/systems.
 
-### 🚀 Getting Started
-New to Zarem? Learn how to create your first project, configure your MIPS version, and run a "Hello World" program. See the [Getting Started Wiki Page](https://github.com/Avid29/Zarem/wiki/Gettings-Started).
+## 🚀 Creating Your First Zarem Project
+New to Zarem? Learn how to create your first project and run a "Hello World" program in your desired architecture.
 
-### 📚 Language Reference
+* [Getting Started with MIPS](https://github.com/Avid29/Zarem/wiki/Gettings-Started-%E2%80%90-MIPS).
 
-* [MIPS Overview](https://github.com/Avid29/Zarem/wiki/MIPS): An overview of MIPS versions, register usages, and calling conventions.
-* [MIPS Cheatsheet](https://github.com/Avid29/Zarem/wiki/MIPS-Cheatsheet): A list of all MIPS instructions, and in which versions they exist.
-* _TODO:_ Directives: How to use .data, .text, .byte, and other assembler directives.
-
-⚙️ Emulator & System
+## ⚙️ Emulation & Systems
 * [Trap Handlers](https://github.com/Avid29/Zarem/wiki/Trap-Handlers): Documentation for how syscalls are handled by the emulator.
 * _TODO:_ ELF Format: Details on how Zarem handles Executable and Linkable Format outputs. 
 
-### ❤️ Support the Project
+## ❤️ Support the Project
 Zarem is an open-source project developed and maintained by [Avid29](https://github.com/Avid29). The continued development of this IDE, including support for additional architectures, debugging tool advancements, performance updates, and new highly detailed visualization features, is supported entirely by the generosity of our community.
 
 #### Sponsorships
