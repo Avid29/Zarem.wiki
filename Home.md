@@ -6,6 +6,7 @@ Zarem is an Integrated Development Environment (IDE) with a custom-built assembl
 New to Zarem? Learn how to create your first project and run a "Hello World" program in your desired architecture.
 
 * [Getting Started with MIPS](https://github.com/Avid29/Zarem/wiki/Gettings-Started-%E2%80%90-MIPS).
+* _TODO:_ Getting Started with RISC-V
 
 ## ⚙️ Emulation & Systems
 * [Trap Handlers](https://github.com/Avid29/Zarem/wiki/Trap-Handlers): Documentation for how syscalls are handled by the emulator.
